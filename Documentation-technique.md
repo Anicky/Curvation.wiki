@@ -31,8 +31,8 @@ Pour apprendre à utiliser NodeJS et les websockets, et rendre ainsi le jeu onli
 ### Création d'un jeu multijoueur avec websockets
 * http://rawkes.com/articles/creating-a-real-time-multiplayer-game-with-websockets-and-node.html
 
-Cette page présente, de manière bien faite avec des exemples concrets, comment commencer un jeu avec les websockets. Plutôt bien fait, ça nous permettra de faire les bases du jeu.
+Cette page présente, de manière bien faite avec des exemples concrets, comment commencer un jeu avec les websockets. Ca nous permettra d'avoir des idées sur la manière de faire pour les bases du jeu.
 
 * http://buildnewgames.com/real-time-multiplayer/
 
-Et cette page va plus loin, en montrant tous les problèmes potentiels du multijoueur. Par exemple, le fait de ne pas se reposer entièrement sur le serveur à cause des latences, et de devoir "prédire" les actions des autres joueurs en attendant la future réponse du serveur...Il va y avoir du travail !
+Cette page va plus loin, en montrant tous les problèmes potentiels du multijoueur. Par exemple, le fait de ne pas se reposer entièrement sur le serveur à cause des latences, et de devoir "prédire" les actions des autres joueurs en attendant la future réponse du serveur.
