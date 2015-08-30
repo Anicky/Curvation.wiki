@@ -2,6 +2,7 @@ Je vous propose de mettre dans cette page des articles/pages web/autres types de
 
 ### Game programming patterns
 * http://gameprogrammingpatterns.com/contents.html
+
 Propose pleins de bonnes façons de faire pour programmer un jeu. Il y a des exemples concrets de code, et les explications claires. Il parle aussi de comment utiliser certains design pattern célèbres : Observer, Singleton, ...
 
 ### MainLoop.js
