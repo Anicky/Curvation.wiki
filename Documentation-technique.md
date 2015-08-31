@@ -1,5 +1,10 @@
 Je vous propose de mettre dans cette page des articles/pages web/autres types de ressources qui pourraient être très intéressants pour le projet.
 
+### Organisation d'un projet en JS
+* http://buildnewgames.com/js-game-code-org/
+
+Propose des idées sur comment organiser/architecturer un projet Javascript.
+
 ### Game programming patterns
 * http://gameprogrammingpatterns.com/contents.html
 
