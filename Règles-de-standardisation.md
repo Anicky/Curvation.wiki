@@ -5,6 +5,7 @@
 ### Syntaxe des commits
 
 [Scope] Explication de la fonctionnalité
+
 Voici les scopes possibles :
 
 * [Player]
