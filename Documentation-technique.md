@@ -1,10 +1,5 @@
 Je vous propose de mettre dans cette page des articles/pages web/autres types de ressources qui pourraient être très intéressants pour le projet.
 
-### Organisation d'un projet en JS
-* http://buildnewgames.com/js-game-code-org/
-
-Propose des idées sur comment organiser/architecturer un projet Javascript.
-
 ### Game programming patterns
 * http://gameprogrammingpatterns.com/contents.html
 
@@ -41,3 +36,8 @@ Cette page présente, de manière bien faite avec des exemples concrets, comment
 * http://buildnewgames.com/real-time-multiplayer/
 
 Cette page va plus loin, en montrant tous les problèmes potentiels du multijoueur. Par exemple, le fait de ne pas se reposer entièrement sur le serveur à cause des latences, et de devoir "prédire" les actions des autres joueurs en attendant la future réponse du serveur.
+
+### Organisation d'un projet en JS
+* http://buildnewgames.com/js-game-code-org/
+
+Propose des idées sur comment organiser/architecturer un projet Javascript.
