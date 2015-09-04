@@ -1,19 +1,21 @@
-Créer la VM (ne pas oublier module forever ppour nodejs qui sert a relancer le serveur en cas de modifs des fichiers)
+En parallèle :
 
-Refaire le systeme de collisions : utiliser la tete des snakes et comparer avec les items d'abord, puis les autres joueurs. Il est important d'utiliser la tete et pas juste tout le cercle, sinon le snake peut se collisionner avec lui meme juste en avancant. Enfin il est possible d'améliorer le système en partitionnant le canvas en zones plus petites (ex Quadtree)
+* Créer la VM (ne pas oublier module forever ppour nodejs qui sert a relancer le serveur en cas de modifs des fichiers)
 
-Faire fonctionner le online : cela va obliger a restructurer une bonne partie de ce qui a ete fait manuellement. Il faut creer des methodes pour dessiner a partir d'infos fournis. Il faut essayer de creer un seul moteur de jeu utilisable en local et online. Le online ferait des emit tandis que le local dessinerait directement.
+    * Refaire le systeme de collisions : utiliser la tete des snakes et comparer avec les items d'abord, puis les autres joueurs. Il est important d'utiliser la tete et pas juste tout le cercle, sinon le snake peut se collisionner avec lui meme juste en avancant. Enfin il est possible d'améliorer le système en partitionnant le canvas en zones plus petites (ex Quadtree)
 
-Ensuite, en parallele :+1: 
+    * Faire fonctionner le online : cela va obliger a restructurer une bonne partie de ce qui a ete fait manuellement. Il faut creer des methodes pour dessiner a partir d'infos fournis. Il faut essayer de creer un seul moteur de jeu utilisable en local et online. Le online ferait des emit tandis que le local dessinerait directement.
 
-Les items
+Ensuite, en parallele :
 
-Le score a atteindre
+* Les items
 
-Les rooms
+* Le score a atteindre
 
-Differents modes de jeu ? Equipe, domination...?
+* Les rooms
 
-La creation de son compte
+* Differents modes de jeu ? Equipe, domination...?
 
-Les autres pages du "site" : actus (blog),  inscription, compte, chercher une room, en creer une avec des options...
+* La creation de son compte
+
+* Les autres pages du "site" : actus (blog),  inscription, compte, chercher une room, en creer une avec des options...
