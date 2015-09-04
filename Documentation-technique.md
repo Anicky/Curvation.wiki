@@ -41,3 +41,6 @@ Cette page va plus loin, en montrant tous les problèmes potentiels du multijoue
 * http://buildnewgames.com/js-game-code-org/
 
 Propose des idées sur comment organiser/architecturer un projet Javascript.
+
+### Principles Of HTML5 Game Design
+* http://www.smashingmagazine.com/2015/09/principles-of-html5-game-design/
