@@ -2,7 +2,7 @@ Avant mon départ en vacances je vous mets quelques pistes pour le système de d
 
 Le plus simple me paraissait être la distance entre deux cercles. Cependant, il y a un risque que le joueur se collisionne avec lui même, juste en avançant, car les cercles se "superposent"...
 
-Il serait possible de de faire seulement l'intersection avec le demi-cercle avant mais ça parait trop complexe à mettre en place. De plus, si la superposition est proche, le problème se pose toujours.
+Il serait possible de faire seulement l'intersection avec le demi-cercle avant mais ça parait trop complexe à mettre en place. De plus, si la superposition est proche, le problème se pose toujours.
 
 J'ai essayé de dessiner moins souvent de points, mais ça ne règle pas le problème de superposition.
 Enfin, j'ai essayé en testant avec tous les autres points qu'on laisse derrière nous, sauf les quelques derniers (je clone le tableau history puis je retire les derniers). Après plusieurs tests j'avais trouvé une formule efficace qui dépend de plusieurs paramètres :
