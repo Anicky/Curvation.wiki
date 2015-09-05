@@ -1,5 +1,11 @@
 Je vous propose de mettre dans cette page des articles/pages web/autres types de ressources qui pourraient être très intéressants pour le projet.
 
+### Trigonometry for Game programming
+* http://www.raywenderlich.com/35866/trigonometry-for-game-programming-part-1
+* http://www.raywenderlich.com/35944/trigonometry-for-game-programming-part-2
+
+Un peu de révisions de maths, ça va nous être utile !
+
 ### Game programming patterns
 * http://gameprogrammingpatterns.com/contents.html
 
