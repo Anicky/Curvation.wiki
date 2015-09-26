@@ -23,11 +23,15 @@ Modify logstash.conf :
 
 Change line 5 :
 
+```
 path => "server.log"
+```
 
 to :
 
+```
 path => "[path/to/Curvation]/server.log"
+```
 
 ```
 > cd [path/to/logstash]/bin
