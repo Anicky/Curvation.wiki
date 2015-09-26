@@ -6,7 +6,7 @@
 * Download Logstash : https://www.elastic.co/downloads/logstash
 * Download Kibana : https://www.elastic.co/downloads/kibana
 * Unzip all folders
-* Place place everything in a folder "elkstack". (ex: On Wamp (Windows) : in "[path/to/wamp]\www\elkstack")
+* Place verything in a folder "elkstack". (ex: On Wamp (Windows) : in "[path/to/wamp]\www\elkstack")
 
 ## Elasticsearch
 
