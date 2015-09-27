@@ -1,5 +1,9 @@
 Je vous propose de mettre dans cette page des articles/pages web/autres types de ressources qui pourraient être très intéressants pour le projet.
 
+### Quadtree
+
+* http://www.mikechambers.com/blog/2011/03/21/javascript-quadtree-implementation/
+
 ### Trigonometry for Game programming
 * http://www.raywenderlich.com/35866/trigonometry-for-game-programming-part-1
 * http://www.raywenderlich.com/35944/trigonometry-for-game-programming-part-2
